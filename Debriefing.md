@@ -37,6 +37,19 @@ OWL is the Web Ontology Language. It is built upon the RDF framework. With OWL w
 Linked data is something that's been here for a while. But a lot of companies don't really talk about it that they use this technology. Linked data is becoming more and more popular as more players get to know the full power.
 
 Linked data is possible because it displays the knowledge in a organization. The relation between data creates new data. Thus with linked data being displayed in a knowledge graph. One gets to see the full knowledge within an organization. This makes organizing and researching much easier.
+
+Described by W3C:
+
+> The term LinkedData refers to a set of best practices for publishing structured data on the Web. These principles have been coined by Tim Berners-Lee in the design issue note LinkedData. The principles are:
+
+> Use URIs as names for things
+Use HTTP URIs so that people can look up those names.
+When someone looks up a URI, provide useful information.
+Include links to other URIs. so that they can discover more things.
+The idea behind these principles is on the one hand side, to use standards for the representation and the access to data on the Web.
+On the other hand, the principles propagate to set hyperlinks between data from different sources.
+
+> These hyperlinks connect all LinkedData into a single global data graph, similar as the hyperlinks on the classic Web connect all HTML documents into a single global information space. Thus, LinkedData is to spreadsheets and databases what the Web of hypertext documents is to word processor files.
   
 
 ## STRVCT
