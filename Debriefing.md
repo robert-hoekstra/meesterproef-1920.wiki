@@ -8,7 +8,7 @@ Wallscope has been working with big data for a while and a lot of visualizing op
 Wallscope has asked me to come with a solution that solves this problem for a big data set. Making the solution dynamic is a must as lots of different data can come into play by the same or other clients. The product needs to show the information and relational data of an object to the user. However, the user experience and thus the user interface should be designed accordingly to the complex data sets that can be used.
 
 # Planning
-Every monday at 15:00 Dutch time we will have a videomeeting with Wallscope. Discussing our progress and concepts. Starting from monday we work on prototyping and concepting. Every wednesday we'll be following a code review by one of our minor lecturers. Every thursday we'll be attending a design review by one of our minor lecturers.
+Every monday at 15:00 Dutch time we will have a videomeeting with Wallscope and Laurens. Discussing our progress and concepts. Starting from monday we work on prototyping and concepting. Every wednesday we'll be following a code review by one of our minor lecturers. Every thursday we'll be attending a design review by one of our minor lecturers. Every friday will be testday with Wallscope.
 
 Over the length of 5 weeks we will iterate over our prototypes. And hopefully work with the biggest data set Wallscope has to offer!
 
