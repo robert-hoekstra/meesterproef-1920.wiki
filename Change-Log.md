@@ -1,5 +1,5 @@
 # May 21 2020
-* Debriefing Modified
-* Concept Added
-* Research Added
+* Debriefing page Modified
+* Concepting page Added
+* Research page Added
 * Change Log Added
