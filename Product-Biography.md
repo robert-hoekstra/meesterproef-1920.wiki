@@ -76,3 +76,12 @@ I had my Code Review with Joost Faber. I asked Joost some questions about how to
 
 ### Design Review
 I had my Design Review with Vasilis van Gemert. I asked him how to approach this problem where the user might end up being overloaded with information. Vasilis was not that experienced with data visualizations therefore he said he did not have the right answer. However he advised us to contact Frank Kloos, Laurens Aarnoudse or Jan Jaap. Those three are experienced with data. Will continue...
+
+## Week 2
+
+### Code Review
+Today I had my code review with Joost Faber. I had a question about the fetch() function and how to implement such a function when working with data that needs dynamically rendered to multiple graphs when the user interacts with one of the graphs.
+
+The solution was quite simple. Write code in a way by keep returning the results. When doing so, one has to write a function within the fetch .then chain that calls for a rendering function for instance. That way the data lives outside of the .then chain.
+
+Also, Joost gave a kind suggestion of using GraphQL when working with massive datasets. I will take a look into that to make the data we are working on more readable and easier to work with.
