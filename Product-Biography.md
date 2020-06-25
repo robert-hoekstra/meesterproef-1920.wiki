@@ -178,7 +178,13 @@ Some of the features were:
 We ended up implementing all these features nicely. The last feature that we would like to add is elastic search. By adding elastic search we could segment even more of the big vocabularies.
 
 ### Meeting with Wallscope
+Our final meeting with Wallscope went great. The people from Wallscope really liked our prototype and are looking into our code for sure. Some functionalities are a bit the same as what Wallscope already had. However they really liked the idea of having multiple visualisations and options to change for a11y. The lads from Wallscope offered us some help and they worked on the API while we were working towards the end presentation. The performance of the application is insane now. We are happy with the performance updates made by Wallscope.
+
+We will be finalising the project with Wallscope upcoming friday by handing over the documentation and by answering a questionary send in by Wallscope
 
 ### End Presentation (Friday)
+The big day. Today we showed our product to all our classmates that were following the minor web development. We saw a lot of products coming by from all kind of different sections. It was interesting to see that all these application were made in a few weeks. All kinds of diverse applications even.
+
+Our application was received very well by the lecturers and coaches. And I think that we can be very proud of our product.
 
 
