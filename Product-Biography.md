@@ -1,6 +1,7 @@
-This page is dedicated to the product biography that is linked to the STRVCT enrichment that Bas, Daniel and I are designing and developing.
+This page is dedicated to the product biography that is linked to the STRVCT enrichment that Bas, Daniel and Robert are designing and developing.
 
 This page will cover iterations, questions and feedback.
+
 
 ## Week 1
 The first week was a bit strange for our project group. A lot of the concepts that come with STRVCT were very abstract to some people. Therefore a lot of deskresearch had to be done. And a lot of questions were asked.
@@ -65,23 +66,110 @@ I hope that makes sense?
 This week we will be focussing on parsing TTL data to Json(LD) and displaying the data with D3.
 
 ### Meeting with Coach
-I attended a meeting with Laurens this week, together with my project mates. We asked several questions about linked data and working together. Next to that we asked if it was fine to develop with NuxtJs or write vanilla JS. After discussing we as a team decided to write in vanilla JS and don't use frameworks. However we are allowed to use some libraries through the NPM system.
+We attended several meetings with Laurens this week. We asked several questions about linked data and working together. Next to that we asked if it was fine to develop with NuxtJs or write vanilla JS. After discussing we as a team decided to write in vanilla JS and don't use frameworks. However we are allowed to use some libraries through the NPM system.
 
 One very important subject was that we need to try to scope the problem of STRVCT towards one thing. As STRVCT comes with a visualization and a CRUD interface. Laurens advised to focus on the visual part first and add the CRUD interface afterwards. As both of the problems might become to complex and tech heavy for the time of 4-5 weeks.
 
 During our meeting with WallScope we discussed this. And they also agreed, the main problem is visualizing the vocabularies. Thus we start prototyping!
 
 ### Code Review
-I had my Code Review with Joost Faber. I asked Joost some questions about how to start on a project with such an abstract goal. He mentioned to chop everything up into modules and divide these between the project members. Start by making a small bits of functionalities that will eventually add up to one and another.
+#### Joost Faber
+Robert had his Code Review with Joost Faber. He asked Joost some questions about how to start on a project with such an abstract goal. He mentioned to chop everything up into modules and divide these between the project members. Start by making a small bits of functionalities that will eventually add up to one and another.
 
 ### Design Review
-I had my Design Review with Vasilis van Gemert. I asked him how to approach this problem where the user might end up being overloaded with information. Vasilis was not that experienced with data visualizations therefore he said he did not have the right answer. However he advised us to contact Frank Kloos, Laurens Aarnoudse or Jan Jaap. Those three are experienced with data. Will continue...
+#### Vasilis van Gemert
+Robert had his Design Review with Vasilis van Gemert. He asked him how to approach this problem where the user might end up being overloaded with information. Vasilis was not that experienced with data visualizations therefore he said he did not have the right answer. However he advised us to contact Frank Kloos, Laurens Aarnoudse or Jan Jaap. Those three are experienced with data. Will continue...
 
 ## Week 2
 
 ### Code Review
-Today I had my code review with Joost Faber. I had a question about the fetch() function and how to implement such a function when working with data that needs dynamically rendered to multiple graphs when the user interacts with one of the graphs.
+#### Joost Faber
+Today Robert had his code review with Joost Faber. He had a question about the fetch() function and how to implement such a function when working with data that needs dynamically rendered to multiple graphs when the user interacts with one of the graphs.
 
 The solution was quite simple. Write code in a way by keep returning the results. When doing so, one has to write a function within the fetch .then chain that calls for a rendering function for instance. That way the data lives outside of the .then chain.
 
-Also, Joost gave a kind suggestion of using GraphQL when working with massive datasets. I will take a look into that to make the data we are working on more readable and easier to work with.
+Also, Joost gave a suggestion of using GraphQL when working with massive datasets. We will take a look into that to make the data we are working on more readable and easier to work with.
+
+#### Janno
+Today Bas had his code review with Janno. They talked about project management and code quality. How do we make sure that we have a product that follows the same style and consistency throughout all the contributors.
+We can manage to do so by prefixing the commits that we make. But we also need to make sure that we work in the same structure. That means that we need to work in the same repo. Work on issues and pull requests so we can see all the contributions and iterations that we make within the project.
+
+Also speaking of code quality. All function should be descriptive on it's own. This enforces great code quality but it also makes sure that other contributors understand your code in a better way. Next to that, we will be doing ourselves a favor if we write down and follow specific code standards.
+
+### Design Review
+#### Koop Reynders
+Today Robert had his Design Review discussed with Koop Reynders. They talked about the fact how you design a product that is not going to be overwhelming to the user. It is one of the problems WallScope comes across when they design products that contain a tremendous amount of linked data. The user ends up by not knowing what to do.
+
+We discussed the combination of a zoomable sunburst chart with a treegraph and on top of the a breadcrumb path. We wanted to know wether or not this could be a good solution the the problem. The user will know where he or she came from and where the current selected datanode is within the dataset. Koop said that this would be a good solution and that it would also be something that needs some testing when the prototype is done.
+
+#### Vasilis van Gemert
+Today Bas had his design review with Vasilis van Gemert. They discussed the prototype that we had until that moment. How we display the linked data and how the interaction flow works within the product. Vasilis told us that we did a nice first attempt for the prototype.
+
+He also mentioned to make sure to use your network and make use of experts that are familliar with linked data and visualizations. Laurens, our coach, could probably help us on that. Else Frank Kloos or Jan-Jaap are some other experts that we could ask for advice.
+
+Next to that he told us that we should keep on experimenting with other similar explorers. Discover the pro's and con's of those explorers and combine them into a product that solves the problem of the big linked data structure.
+
+## Week 3
+
+### Meeting with coach
+Today we had a meeting with our coach, Laurens. We showed Laurens our product and he was pleased with what he saw. Laurens understands the complexity and struggle that comes with working with D3 but he thinks that we made some nice progress to it.
+
+We also discussed teamwork within the project. Overall we think that the teamwork has become better. Mainly because of Bas keep encouraging to work within the team repo and make issues for everything you work on. 
+
+That way we encourage to keep on working and reviewing together. Thus maintaining overview and quality standards of the product.
+
+Laurens advised us on working on an extra layer to the product. A layer that explains itself and how the user is going to be experiencing the product. The product is missing some points now that should be fixed: 
+
+* Editing Triples
+* Creating new Triples
+* A guide on how to use the product (step by step tutorial?)
+* Cool features that enhance the experience
+* Live Search
+* Crumble Path
+
+### Meeting with Wallscope
+Today we showed our product to WallScope (and WallScope showed their prototype to us)
+We showed WallScope our prototype with the file structure graph and the sunburst chart. They really liked the idea of the product. They were also amazed by the fact that we made a product that was quite similar to their solution. Thus verifying that their solution is probably one of the few solutions that work best for this problem. Our product is different tho in a way that we visualize from an empty zero state to a starting node that is clicked on by the user. 
+
+We opped some features, the same in the list above that we discussed with Laurens. They think it would be great to see them next week in the following meetup. 
+
+We also took a look at the prototype WallScope had. It was a nice prototype to see and they had the functionality of editing, removing, adding triples. And they even had a live search to it.
+
+We really liked their idea and we will continue to add the best from both worlds into our prototype.
+
+### Code Review
+
+#### Janno
+Today Rob had his code review with Janno. We discussed code style and quality and also the complexity of the product versus the different rubrics that need to be filled.
+
+Janno thinks it is best practice to work with one style of coding from the beginning of the project. As far as linting and working in modules, we got that covered. However when it comes to coding we think it is a good practice to have one standard. Thus Janno told us that it is important to refactor the code into one straight style and continue working with one style for the whole duration of the project.
+
+Writing a piece about the rules we made up for coding and reflecting on our progress we made is something that is very valuable according to Janno.
+
+Also Janno gave advice on the project. He thinks it would be a good decision to check what kind of features could be implemented to the application that really enrich the product. But also gives us ways to accomplish mandatory rubrics from the minor web dev.
+
+Daniel discussed Browser-tech with Janno. How it would be a good practice to work with progressive enhancement within a complex D3 product in which we are working right now.
+
+Janno advised us to experiment with a server side rendered table. On top of that we could add a visualization with css and javascript. And we could serve that back to the client side.
+
+### Design Review
+Today Rob had his Design Review with Koop. We discussed about how to create an User-Experience that enhances and explains the product in itself. However when Rob wanted to demonstrate the product. Koop immediately noticed that I had to explain several parts of the application:
+
+* The user is now in the application itself, not at the start screen
+* The user was already at the application screen because there was already a dataset available on the server.
+
+For the following problems Koop had some hints for us in what way we should come with a solution to those problems. We need to come up with some kind of instruction/ zero state or whatever state that tells the user what is happening and what has happened and why a user sees a specific screen. 
+
+In short: the application needs to be self explanatory.
+This advice goes hand in hand with what Laurens advices us as well. We need to come up with a CMD like solution that really adds UX value to the product.
+
+## Week 4
+
+### Meeting with coach
+
+### Meeting with Wallscope
+
+### Code Review
+
+### Design Review
+
