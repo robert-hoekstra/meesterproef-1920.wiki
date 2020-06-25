@@ -163,13 +163,22 @@ For the following problems Koop had some hints for us in what way we should come
 In short: the application needs to be self explanatory.
 This advice goes hand in hand with what Laurens advices us as well. We need to come up with a CMD like solution that really adds UX value to the product.
 
-## Week 4
+## Week 4 
+After our meeting with the coach and WallScope we worked towards finalizing the end product. Before friday we wanted to add a few more features and complete the documentation for the project.
 
-### Meeting with coach
+Some of the features were:
+
+* Ability to add triples
+* Add options to the product for a11y 
+* Add styling to prototype
+* Refactor login session
+* Add Zero State
+* Add multiple graphs
+
+We ended up implementing all these features nicely. The last feature that we would like to add is elastic search. By adding elastic search we could segment even more of the big vocabularies.
 
 ### Meeting with Wallscope
 
-### Code Review
+### End Presentation (Friday)
 
-### Design Review
 
