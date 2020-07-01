@@ -19,19 +19,19 @@ We want to pick several subjects that we will work on within the project.
 
 ## Progressive Web Apps
 * Understand the benefits and differences of client side and server side rendering. What am I going to let the server do and what is going to happen on the client side. Will most likely be a performance issue.
-* Show understanding of a service worker. And make sure the service worker enhances the application in a good way
-
+* Show understanding of a service worker. And make sure the service worker enhances the application in a good way.
 
 ## Browser Technologies
-* Progressive Enhancement - Working from the progressive enhancement methodology and not the graceful degredation method. Testing with JavaScript off is one of the testing features to check progressive enhancement.
-* Feature Detection - Feature detection in order to improve graphical rendering on devices. (visuals depend on CPU power by default when using D3 within a SVG element. I want to improve graphical performance for huge datasets like unesco.
+* Progressive Enhancement - Working from the progressive enhancement methodology and not the graceful degradation method. Testing with JavaScript off is one of the testing features to check progressive enhancement. However because of the usage of D3 and some checks. And the knowledge that the application is going to be used in a corporate environment. We made JavaScript mandatory as such.
+* Feature Detection - Feature detection in order to improve graphical rendering on devices. (visuals depend on CPU power by default when using D3 within a SVG element. I want to improve graphical performance for huge datasets like unesco. I did a lot of research to visualizing SVG into a browser with the help of the GPU. There were some tricks with graphql and webql but this seemed to be a problem on its own that we did not have enough time to solve.
 
 ## Web Design
-* Understand the user needs and use them in your design - Interviewing WallScope about the project. Learn how to ask proper questions to gain valuable information. Documenting the information is also part of the plan.
-* Use Design Principles in your Design. Researching different design principles and adding them to the project. Thinking about exclusive or inclusive design. Not sure yet.
+* Understand the user needs and use them in your design - Interviewing WallScope about the project. Learn how to ask proper questions to gain valuable information. Documenting the information is also part of the plan. Documenting the proces, show iterations and ask them questions that would help us tremendously.
 * Learn how to test and show results (iteration process with WallScope and Laurens). Also documenting results is part of the plan.
 
 ## Real time Web
-* Project - Professional Documentation and working together in a GitProject for the first time. Will be comitting and segmenting my work and contributions as much as possible
-* Complexity - Complex features that are really an enhancement of the product and show proper knowledge of technical design. I want to explore undiscovered area's within webdevelopment that I can implement in Strvct
+* Project - Professional Documentation and working together in a GitProject for the first time. Will be committing and segmenting my work and contributions as much as possible
+* Complexity - Complex features that are really an enhancement of the product and show proper knowledge of technical design. I want to explore undiscovered area's within web development that I can implement in STRVCT. 
+
+I worked with the Lighthouse CLI, Vue & Nuxt, D3, Webpack/rollup, GitHub Projects. To learn new skills or improve on skills that were not sufficient enough.
 
