@@ -75,15 +75,30 @@ As mentioned before, Bas took on the role of project management. And thus we all
 More of my progress with GitHub and working in a group can be read below:
 
 ### Projects
-Over the last couple of months/years I did quite some tech projects together with other students. However I never really dived into working together on a project in GitHub. Normally we would just have 1 person owning a repository and making sure it would be online and working by the end of the course. 
+Over the last couple of months/years I did quite some tech projects together with other students. However I never really dived into working together on a project in GitHub. Normally we would just have 1 person owning a repository and making sure it would be online and working by the end of the course. However this time Bas had a setup a very neat environment to work with. Everything was completely linked to GitHub, automatically checked by Lighthouse CLI and deployed to Heroku.
+
+
+We discussed some rules that would improve our workflow. Rules about branches, committing, reviewing and merging.
 
 ### Branches
+For every feature that we would work on we would work from a newly created branch from the develop branch. This way we could easily maintain overhead and hopefully don't get a lot of merge conflicts in the feature. This went really well as all members worked on their own branches.
 
-### Merging
+### Commits
+For every new feature on its own and every small sub feature we agreed to commit every time when a feature was done. The commit needs to be described in a way with a message that it is easy for others to follow what the commit is all about.
+
+### Pull Request
+After a feature was worked out we made sure to fire a pull request. The pull request needs to be labeled and added to the GitHub Project. In order to accept the pull request, a review from all members was mandatory. We did so in order to maintain code quality but also to make sure that we had 3 people looking at the same code every time. We think that this would make the chance of having errors as small as possible.
+
+When the reviews were positive and the pull request was accepted as 'ready to merge' by the other members. The feature would be ready to be merged into the develop branch.
 
 ### Review
+Reviewing is something we did together and solo. Many moments during the project we worked on a single feature via Discord livestreaming. The also explains the amount of commits and pull requests variating from member to member. On the other hand we did some solo reviewing as well. Personally I really liked the live coding as I could learn very much from Bas his coding. But it was in my opinion also a very great way to discuss the project and to be up to date with the project.
+
+### Merging
+Merging actually went as a charm. I heard a lot of horror stories about merging. But this approach Bas thought us the last couple of weeks made sure that we had less to zero merge conflicts!
 
 ## Live Sessions
+During the second phase we worked together a lot on Discord. Sometimes we worked solo on a feature to combine it as a whole (A11Y settings, Filetree, Upload of Data, styling, layout) but sometimes we also worked together on solving a problem within a feature that would take up a lot of time. For instance, cleaning the data. Or visualizing all the graphs in a way that it would make sense to the user. I personally learned a lot from Bas his github workflow and coding, he is much more experienced than I am so that was a great learning chance to see how he codes. Together with Daniel I had a lot of coding and concepting sessions that formed the prototype as it is right now.
 
 ## Documenting
 As far as documenting goes. I took the role of making sure to document everything that would be needed in order to create a professional document to the repository we were working in.
