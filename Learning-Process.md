@@ -55,18 +55,27 @@ The user now has the ability to navigate through the information via the sunburs
 So I came with the idea to add a zero state to the chart. A zero state that explains the user with text to select a starting node from the list on the left sidebar in order to visualize the linked data.
 
 ## Linked Data
+The lads from WallScope provided us with an API in which we could make calls to. The api would answer the request with a list of JSON objects. It was our task to make sure the JSON data gets transformed into JSON-LD data. Nested JSON data that can be used to display information with D3 visuals.
+
+Daniel started working on cleaning the data and made his own vanilla ways of creating the desired data structure.
+
+I started to fiddle with D3. Because I know it should be possible to manage these large amounts of data with D3.
 
 ### D3.Nest
+I ended up using D3 nest with rollup and sum methods to create the desired Data I needed. Unfortunately this piece of code did not make the end product as Daniel simply fixed the linked data issue a few moments earlier than I did. However I did figure out how to create JSON LD with D3 and I am very happy with having that piece of knowledge.
 
-### TTL
+### Concept of Linked Data
+I learned a lot from Linked Data. More than I knew from Information Design. However writing it all down in this wiki would be repetitive as I have documented our and my findings here in the group repo: [My understanding of Linked Data](https://github.com/aaraar/strvct/wiki/Design-Rationale#what-is-linked-data)
 
-### OWL
-
-### Skemes
+In above link I discuss the structure, syntax and usage of linked data.
 
 ## GitHub
+As mentioned before, Bas took on the role of project management. And thus we all agreed on working in a specific workflow. This workflow seemed pretty interesting to me but also frightening at the same time. At first I did not really felt comfortable with committing and making pull requests. As I rather just shared my code during live sessions or via slack. However for the minor web dev I really wanted to know how it is work within a group on a project via GitHub
+
+More of my progress with GitHub and working in a group can be read below:
 
 ### Projects
+Over the last couple of months/years I did quite some tech projects together with other students. However I never really dived into working together on a project in GitHub. Normally we would just have 1 person owning a repository and making sure it would be online and working by the end of the course. 
 
 ### Branches
 
@@ -75,5 +84,12 @@ So I came with the idea to add a zero state to the chart. A zero state that expl
 ### Review
 
 ## Live Sessions
+
+## Documenting
+As far as documenting goes. I took the role of making sure to document everything that would be needed in order to create a professional document to the repository we were working in.
+
+Most of the wiki, including the Design Rationale has been written by me [Design Rationale](https://github.com/aaraar/strvct/wiki/Design-Rationale).
+
+Documentation was a big part of the meesterproef and together with input from Bas, Daniel and Me we managed to create documentation that is really valuable to us and others.
 
 
