@@ -1,28 +1,78 @@
-# Vue JS
+This part of the wiki covers almost all my learnings during the complete Meesterproef session.
 
-# Nuxt JS
+# First Part
+I want to start with a disclaimer at first. When we started working with WallScope we had our meeting pretty soon. However the concept that WallScope had to share with us was pretty 'magic' to us. We did not quite understand what WallScope was aiming for. So WallScope gave us some documents which we could read to get our hands on what they are working with. And what they want to offer to their clients.
 
-# D3
+At first we thought that WallScope wants to make a system in where their clients can 'dump' datafiles. And the system would create linked data from that in a triple store way. However after a week or two we came to the conclusion that this was not quite what WallScope had in mind.
 
-## Sunburst Charts
+WallScope wanted to create an interface that can display data in a way that it makes sense to the user. When working with data that is very big you come to a problem that visualizing everything in a bunch becomes quite difficult.
 
-# Linked Data
+So me and the rest started working individually on some concepts. We did not quite know if we wanted to work together or solo. So everyone worked on their own project and we shared some ideas.
 
-## TTL
+After a few concepts, brainstorm sessions, coaching moments with Laurens and pitches with WallScope. We came to the conclusion that it would be best for everybody to work together.
 
-## OWL
 
-## Skemes
+## Vue JS
+Since the start of working with the Ember Framework during the Information Design track I was interested in working with the Vue JS framework. I started with a standard Vue JS application with Nuxt added to it. I made a portfolio website once in vue but it was more a templating engine with a router to me than a web application.
 
-#GitHub
+## Nuxt JS
+Bas advised me to give Nuxt a try. As Nuxt will make the complete environment from Vue even better and you could start prototyping right away. I really likes Nuxt. The way it watches file changes and creation/deletions being made by the developer. I started on working with a standard SPA environment and read a lot about the WallScope STRVCT project. However due to grading issues and learning processes we choose to keep it vanilla in the second part of the meesterproef.
 
-## Projects
+So I continued with Nuxt and made my Weekly Nerd project instead with Nuxt. You can find it here: [Weekly Nerd](https://robert-hoekstra.github.io/weekly-nerd-1920/)
 
-## Branches
+# Second Part
 
-## Merging
+The second part of the project contained the last 3 weeks of the project. We told our coach and WallScope that we would work together. And that we would share and create the best of both worlds when it came tot the different concepts that we made.
 
-## Review
+We made sure that everybody had a role within the group. Bas being the project manager and setting up everything that is related to working with GitHub projects and version control. Daniel and I were more focussed on designing an interface and creating it with the help of frontend techniques like D3 and the STRVCT API.
+
+From this moment till the end of the project we started working as a group.
+
+
+## D3
+We al agreed upon the usage of D3 to visualize the data that we retrieved from the STRVCT API.
+D3 is a JavaScript Library I first used during the Information Design Track. It is a very big, complex and strong library. D3 was very intimidating for my during the Information Design Track. However I knew the potential of D3 and together with Daniel we worked on getting some visualizations done. Starting with the Sunburst Chart.
+
+We noticed some other libraries that could also be used to display the data however most of them lack the variety D3 offers to developers.
+
+### Sunburst Chart
+So to begin with we started working on a Sunburst Chart. The first week and a half we tried on getting the chart done. This included making sure the data was in the right structure (which it wasn't). But also making the right calculations to display the data in a way that it would make sense to the user.
+
+We started tearing down examples we found on the showcase page of D3. And after a while of trial and error we came to our core problem, why our data would not visualize.
+
+In order to display linked data in a sunburst one have to make sure you enter a JSONLD file to the chart. And it is also important to add a value of 1 or 2 to every single last child element in the hierarchy. The code that we found calculates the sized of every parent based on the amount of children it is (and thus adds up all the values that are stored within the child elements). By doing so D3 knows at what layer a child is being positioned in the chart. But also knows how big the partition within the circle needs to be allocated to the child element.
+
+At first we had a very big sunburst chart that visualized all the data. We instantly knew that this wouldn't be the right solution for WallScope.
+
+So I started on thinking in ways that we could improve and enhance the user experience if it comes to the sunburst chart.
+
+One of the very first improvements that I worked on was making sure that the user could zoom & pan on the sunburst. This way the user can navigate and read the data in his own way. Adding this functionality was quite a problem. Eventually I came with an solution to add the viewBox property to the SVG sunburst chart. and on top of that a div that is smaller than the SVG with some overflow properties. This made sure it was possible to scroll and pan. This did not quite work as planned. So eventually I stumbled upon D3.Zoom(), a sub library that I came across first but I didn't quite figure out how to use it. As the viewbox solution did not work completely well I wanted to add D3.Zoom to the chart as wel. I added the D3.Zoom() function on the group being made within D3. In this way zooming is working great, however I did not manage to fix the panning issue. When a user tries to pan the chart bounces to a different universe within a split second which brakes the chart.
+
+I also came with the idea to segment the data that we visualize into chunks that were relevant to the user. This could be achieved by adding a live search, or in our case: A filetree structure in which the user selects a starting node that acts as the parent for the sunburst chart. 
+
+The user now has the ability to navigate through the information via the sunburst and the filetree structure. Thus making it a better user experience in my opinion. I think it is very important to let the user learn what he sees and how to use the program bit by bit. You won't achieve that goal by visualizing all the data at once.
+
+So I came with the idea to add a zero state to the chart. A zero state that explains the user with text to select a starting node from the list on the left sidebar in order to visualize the linked data.
+
+## Linked Data
+
+### D3.Nest
+
+### TTL
+
+### OWL
+
+### Skemes
+
+## GitHub
+
+### Projects
+
+### Branches
+
+### Merging
+
+### Review
 
 ## Live Sessions
 
